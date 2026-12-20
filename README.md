@@ -1,5 +1,8 @@
 # BRISTLE — multi-page storefront
 
+Live Demo: https://barber-shop-bristle.vercel.app
+LinkedIn Post: https://lnkd.in/p/dqMkNAJH
+
 This project is a refactor of the supplied `Barber Shop-Bristle.html`. It preserves the original warm-stone design, product catalogue, local photos, menu animation, contact details and demo shopping flow. It is not a barber appointment system.
 
 ## Project structure
